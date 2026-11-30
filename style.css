@@ -1,6 +1,14 @@
+body {
+    background-color: #E5E5E5;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
 header {
-    background-color: #13365C;
-    color: #D8DDE3;
+    background-color: #000000;
+    color: #FFFFFF;
     text-align: center;
     max-width: 800px;
     margin: 0 auto;
@@ -8,8 +16,8 @@ header {
 }
 
 main {
-    background-color: #D8DDE3;
-    color: #13365C;
+    background-color: #FFFFFF;
+    color: #000000;
     max-width: 800px;
     margin: 0 auto;
     padding: 16px;
@@ -17,6 +25,10 @@ main {
 
 article {
     display: flex;
+    gap: 15px;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
 }
 
 img {
@@ -26,4 +38,49 @@ img {
 
 .artigo-autor {
     font-weight: bold;
+}
+
+button {
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 1px solid #000000;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+/* Estilos para o Modo Escuro */
+body.modo-escuro {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+body.modo-escuro header {
+    background-color: #FFFFFF;
+    color: #000000;
+}
+
+body.modo-escuro main {
+    background-color: #111111;
+    color: #FFFFFF;
+}
+
+body.modo-escuro article {
+    border-bottom: 1px solid #FFFFFF;
+}
+
+body.modo-escuro button {
+    background-color: #000000;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+}
+
+body.modo-escuro button:hover {
+    background-color: #FFFFFF;
+    color: #000000;
 }
